@@ -1,0 +1,39 @@
+/* src/index.css */
+@import "tailwindcss";
+
+@theme {
+  --color-deep-space: #0B1F3A;
+  --color-cosmic-purple: #3A1C71;
+  --color-fiery-orange: #FF6A00;
+  --color-electric-blue: #00C2FF;
+  --color-near-black: #05070D;
+  --color-soft-white: #EAEAEA;
+  --color-forest-green: #1B4332;
+  --color-moss-green: #2D6A4F;
+  --color-neon-green: #52FFB8;
+  --color-dark-green-black: #081C15;
+  --color-neon-blue: #00E5FF;
+  --color-dark-navy: #001F3F;
+}
+
+@layer base {
+  body {
+    background-color: var(--color-near-black);
+    color: var(--color-soft-white);
+    font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  }
+}
+
+@layer components {
+  .gradient-primary {
+    background: linear-gradient(135deg, #0B1F3A, #3A1C71);
+  }
+  .btn-glow {
+    box-shadow: 0 0 15px #FF6A00;
+  }
+  .text-gradient {
+    background: linear-gradient(135deg, #FF6A00, #00C2FF);
+    background-clip: text;
+    color: transparent;
+  }
+}
